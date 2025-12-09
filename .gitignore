@@ -1,0 +1,28 @@
+# Large data files - must download from Kaggle
+
+*.npz
+
+flo_images/
+
+
+
+# Generated outputs - will be recreated
+
+circadian_features.csv
+
+network_ready_features.csv
+
+*.png
+
+
+
+# R/Python artifacts
+
+.Rhistory
+
+.RData
+
+__pycache__/
+
+*.pyc
+
